@@ -1,101 +1,68 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=soft&color=fdf0f5&height=140&text=Aaliya+Hussain&fontSize=36&fontColor=7a1f3d&fontAlign=50&desc=android+dev+·+ml+explorer+·+building+things+that+think+🎀&descSize=14&descColor=b06080&descAlignY=68)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaliya%20Hussain-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaliya-hussain-92194b325/)
-[![GitHub](https://img.shields.io/badge/GitHub-Aaliyahussain27-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Aaliyahussain27)
-[![SIES GST](https://img.shields.io/badge/SIES%20GST-Computer%20Engineering-blueviolet?style=flat-square)](https://github.com/Aaliyahussain27)
-
-</div>
-
----
-
-### Hi, I am Aaliya
-
-Android Developer building with Kotlin, Jetpack Compose and real-world architecture.
-Cross-platform in React Native, and picking up applied ML because I want the apps I build to actually think.
-Active open-source contributor (GSSoC'26). Currently part of SIES GST's Technical Team.
-
-Proud of where I am but nowhere near satisfied. 🎀
-
----
-
-### Languages & Tools
-
-**Android Development**
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white)
-![Room](https://img.shields.io/badge/Room%20DB-4285F4?style=flat-square&logo=google&logoColor=white)
-
-**Cross-Platform & ML**
-
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-
----
-
-### Featured Projects
-
-| Project | What it does | Stack |
-|--------|-------------|-------|
-| [**RapidReach**](https://github.com/Aaliyahussain27/RapidReach) | One-tap SOS system with biometric-protected alert cancellation and real-time location sharing. Offline emergency services lookup via Overpass API — no paid map dependency. Supabase-backed sync with Room + WorkManager for 100% delivery even under network loss. | Kotlin · Jetpack Compose · Supabase · OSMDroid · Room · WorkManager |
-| [**ContextCam**](https://github.com/Aaliyahussain27/ContextCam) | Auto-detects document type (health/legal/academic) via on-device OCR and runs mode-specific analysis through Gemini API. Offline-first pipeline using Firebase ML Kit for instant text extraction, with privacy-focused local history (30-day auto-delete, PDF export). | React Native · Expo · Gemini API · Firebase ML Kit |
-| [**OneStop**](https://github.com/Aaliyahussain27/OneStop) | Structured productivity system — habit/goal tracking, study timer, playlist manager. Built on MVVM with a focus on clean, scalable architecture over a growing feature set. | Kotlin · MVVM · Room · Retrofit · Material 3 |
-
----
-
-### Open Source — GSSoC 2026
-
-Contributing across repos in different stacks, not just one comfort zone:
-
-- **HerStack** — built a 6-panel interactive storyboard explaining CNNs (Vite + React)
-- **PlaceMentor369** — fixed a blocking syntax error and implemented two missing utility modules (`skillGapAnalysis.js`, `learningResources.js`) (Node.js · Express · MongoDB)
-- **OMNYX-OS** — designed empty-state UI for the Threat Feed tab, standardized spacing/radius tokens across cards and chips (React Native · TypeScript)
-- **SecuScan** — completed a spider plugin PR, including a checksum refresh fix after metadata changes
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Aaliyahussain27&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" height="160"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaliyahussain27&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" height="160"/>
+<img src="./assets/hero.svg" width="100%" alt="Aaliya Hussain Header" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Aaliyahussain27&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa"/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-aaliyahussaindev.vercel.app-2E2A2B?style=flat-square&labelColor=7D4E5D&color=2E2A2B)](https://aaliyahussaindev.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-Aaliyahussain27-2E2A2B?style=flat-square&labelColor=7D4E5D&color=2E2A2B)](https://github.com/Aaliyahussain27)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Aaliya_Hussain-2E2A2B?style=flat-square&labelColor=7D4E5D&color=2E2A2B)](https://www.linkedin.com/in/aaliya-hussain-92194b325/)
+
+<br/>
+
+<img src="./assets/highlights.svg" width="100%" alt="Highlights" />
 
 </div>
 
 ---
 
-### Currently Learning
+### `01.WORK` // Selected Projects
 
-- Core ML algorithms — not just using them, *understanding* them
-- Deep learning from scratch
-- Advanced Jetpack Compose patterns
-- Gemini API · Google Cloud · RAG architectures
+| Project | What it does | Stack | Stars |
+|:---|:---|:---|:---:|
+| [**RapidReach**](https://github.com/Aaliyahussain27/RapidReach) | Offline-first SOS safety app with biometric abort protection, fake call, live location broadcast, and cached emergency helplines via Overpass API. Built to survive spotty networks with Room + WorkManager. | `Kotlin` · `Compose` · `Room` · `OSMDroid` | ![stars](https://img.shields.io/github/stars/Aaliyahussain27/RapidReach?style=flat-square&color=7D4E5D&labelColor=2E2A2B) |
+| [**Context Cam**](https://github.com/Aaliyahussain27/ContextCam) | Auto-detects document types (health/legal/academic) using on-device OCR and runs mode-specific Gemini API analysis. Privacy-first local history with 30-day auto-delete and PDF export. | `React Native` · `Expo` · `ML Kit` · `Gemini` | ![stars](https://img.shields.io/github/stars/Aaliyahussain27/ContextCam?style=flat-square&color=7D4E5D&labelColor=2E2A2B) |
+| [**PhantomPkg**](https://github.com/Aaliyahussain27/PhantomPkg) | VS Code extension and FastAPI static-analysis tool detecting AI-hallucinated and typosquatted Python & Node packages before install. | `Python` · `FastAPI` · `AST` · `AppSec` | ![stars](https://img.shields.io/github/stars/Aaliyahussain27/PhantomPkg?style=flat-square&color=7D4E5D&labelColor=2E2A2B) |
 
 ---
 
-### Get in touch
+### `02.OSS` // GSSoC'26
 
-[![LinkedIn](https://img.shields.io/badge/Let's%20connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaliya-hussain-92194b325/)
+- **HerStack** — built a 6-panel interactive storyboard explaining CNNs (`Vite` · `React`)
+- **PlaceMentor369** — fixed a blocking syntax error and implemented `skillGapAnalysis.js` & `learningResources.js` (`Node.js` · `Express` · `MongoDB`)
+- **OMNYX-OS** — designed empty-state UI for the Threat Feed tab and standardized spacing/radius tokens (`React Native` · `TypeScript`)
+- **SecuScan** — completed a spider plugin PR with a checksum refresh fix after metadata changes
+
+---
+
+### `03.LOG` // Metrics & Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aaliyahussain27&show_icons=true&hide_border=false&border_color=4A3944&title_color=D47A96&icon_color=D47A96&text_color=F5EFEA&bg_color=181517" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Aaliyahussain27&show_icons=true&hide_border=false&border_color=2E2A2B&title_color=7D4E5D&icon_color=7D4E5D&text_color=2E2A2B&bg_color=FAF6F0" height="155" />
+</picture>
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaliyahussain27&layout=compact&card_width=320&hide_border=false&border_color=4A3944&title_color=D47A96&text_color=F5EFEA&bg_color=181517" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaliyahussain27&layout=compact&card_width=320&hide_border=false&border_color=2E2A2B&title_color=7D4E5D&text_color=2E2A2B&bg_color=FAF6F0" height="155" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Aaliyahussain27&background=181517&border=4A3944&stroke=4A3944&ring=D47A96&fire=D47A96&currStreakLabel=D47A96&currStreakNum=F5EFEA&sideNums=F5EFEA&sideLabels=B8ABB2&dates=B8ABB2" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aaliyahussain27&background=FAF6F0&border=2E2A2B&stroke=DFD6CA&ring=7D4E5D&fire=7D4E5D&currStreakLabel=7D4E5D&currStreakNum=2E2A2B&sideNums=2E2A2B&sideLabels=6E6563&dates=6E6563" />
+</picture>
+
+</div>
+---
+
+<div align="center">
+
+*Want to talk Android, Edge ML, or break something together?*
+
+[**Visit Portfolio ↗**](https://aaliyahussaindev.vercel.app/)  ·  [**LinkedIn ↗**](https://www.linkedin.com/in/aaliya-hussain-92194b325/)
+
+</div>
