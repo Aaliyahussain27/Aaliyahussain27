@@ -1,0 +1,23 @@
+<svg width="880" height="210" viewBox="0 0 880 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="6" y="6" width="868" height="198" fill="#2E2A2B" />
+  
+  <rect x="0" y="0" width="868" height="198" fill="#FAF6F0" stroke="#2E2A2B" stroke-width="2" />
+  
+  <rect x="0" y="0" width="490" height="198" fill="#7D4E5D" stroke="#2E2A2B" stroke-width="2" />
+
+  
+  <text x="38" y="54" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="10.5" fill="#F2ECE1" letter-spacing="1.5">● OPEN TO INTERNSHIPS</text>
+  <text x="38" y="106" font-family="Georgia, serif" font-weight="800" font-size="46" fill="#FFFDF9" letter-spacing="-0.8">Aaliya</text>
+  <text x="38" y="152" font-family="Georgia, serif" font-weight="800" font-size="46" fill="#FFFDF9" letter-spacing="-0.8">Hussain</text>
+
+  
+  <text x="526" y="56" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="10" fill="#7D4E5D" letter-spacing="1.5">FOCUS</text>
+  <text x="526" y="80" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="14" fill="#2E2A2B">Native Android &amp; Offline-First Systems</text>
+  <text x="526" y="101" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" fill="#6E6563">Applied ML on constrained hardware</text>
+
+  <line x1="526" y1="122" x2="830" y2="122" stroke="#DFD6CA" stroke-width="1.5" />
+
+  <text x="526" y="146" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="10" fill="#7D4E5D" letter-spacing="1.5">STACK</text>
+  <text x="526" y="168" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#2E2A2B">Kotlin · Compose · React Native · Python</text>
+</svg>
