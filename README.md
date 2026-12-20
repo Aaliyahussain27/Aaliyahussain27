@@ -14,26 +14,21 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/receipt.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/receipt.svg" />
-        <img src="./assets/receipt.svg" width="100%" alt="Receipt of Things Shipped" />
-      </picture>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-        <img src="./assets/oss-dark.svg" width="100%" alt="GSSoC'26 Side Quests" />
-      </picture>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/receipt.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/receipt.svg" />
+  <img src="./assets/receipt.svg" width="420" alt="Receipt of Things Shipped" />
+</picture>
 
 <br/>
+
+<sub>
+  <a href="https://github.com/Aaliyahussain27/RapidReach"><strong>RapidReach ↗</strong></a>  · 
+  <a href="https://github.com/Aaliyahussain27/ContextCam"><strong>Context Cam ↗</strong></a>  · 
+  <a href="https://github.com/Aaliyahussain27/PhantomPkg"><strong>PhantomPkg ↗</strong></a>
+</sub>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aaliyahussain27&show_icons=true&hide_border=false&border_color=4A3944&title_color=D47A96&icon_color=D47A96&text_color=F5EFEA&bg_color=181517" />
@@ -47,18 +42,8 @@
 
 <br/>
 
-<a href="https://github.com/Aaliyahussain27/Aaliyahussain27/blob/main/do-not-scan.md">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/barcode-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/barcode-light.svg" />
-    <img src="./assets/barcode-dark.svg" width="310" alt="DO NOT SCAN // PROD_KEY_V4" />
-  </picture>
-</a>
-
-<br/>
-
 *Down to talk Android, Edge ML, or respectfully break something in staging.*
 
-[**Portfolio ↗**](https://aaliyahussaindev.vercel.app/)  ·  [**LinkedIn ↗**](https://www.linkedin.com/in/aaliya-hussain-92194b325/)  ·  [**Medium ↗**](https://medium.com/@aaliyahussain2709)
+[**Portfolio**](https://aaliyahussaindev.vercel.app/)  ·  [**LinkedIn**](https://www.linkedin.com/in/aaliya-hussain-92194b325/)  ·  [**Medium**](https://medium.com/@aaliyahussain2709)
 
 </div>
