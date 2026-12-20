@@ -1,0 +1,23 @@
+<svg width="420" height="390" viewBox="0 0 420 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="419" height="389" rx="10" fill="#181517" stroke="#4A3944" stroke-width="1" />
+  <text x="26" y="36" fill="#D47A96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">GSSoC'26 SIDE QUESTS</text>
+  <line x1="24" y1="50" x2="396" y2="50" stroke="#4A3944" stroke-width="1" />
+
+  <text x="26" y="92" fill="#F5EFEA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">[✓] HerStack</text>
+  <text x="26" y="112" fill="#B8ABB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">6-panel interactive CNN storyboard</text>
+  <text x="26" y="128" fill="#D47A96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Vite · React</text>
+
+  <text x="26" y="164" fill="#F5EFEA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">[✓] PlaceMentor369</text>
+  <text x="26" y="184" fill="#B8ABB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Evicted blocking syntax error; skill gap analysis</text>
+  <text x="26" y="200" fill="#D47A96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Node.js · Express · MongoDB</text>
+
+  <text x="26" y="236" fill="#F5EFEA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">[✓] OMNYX-OS</text>
+  <text x="26" y="256" fill="#B8ABB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Threat Feed empty-state UI &amp; design tokens</text>
+  <text x="26" y="272" fill="#D47A96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">React Native · TypeScript</text>
+
+  <text x="26" y="308" fill="#F5EFEA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">[✓] SecuScan</text>
+  <text x="26" y="328" fill="#B8ABB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Spider plugin PR + checksum refresh fix</text>
+  <text x="26" y="344" fill="#D47A96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">AppSec · Python</text>
+
+  <text x="394" y="368" text-anchor="end" fill="#B8ABB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-style="italic">*4 / 4 side quests survived*</text>
+</svg>
